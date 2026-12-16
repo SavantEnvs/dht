@@ -1,0 +1,11 @@
+project: savantenvs/dht
+target: dht_periodic_fuzz
+
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/dht_periodic_fuzz/testsuite
+
+cmds:
+  - cmd: /mayhem/dht_periodic_fuzz
+    libfuzzer: true
+    timeout: 5
